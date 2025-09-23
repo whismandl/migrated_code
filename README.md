@@ -1,3 +1,3 @@
-# SpinDance
-SpinDance coding challenge
+# Smart Vision Lights
+SVL github training
 modified.
